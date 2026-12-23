@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [danish] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Vis adgangskode');
+define('_HIDE_PASSWORD', 'Skjul adgangskode');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Kontoen blev ikke gemt: dens nuværende niveau kunne ikke læses. Prøv igen.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Kontoen blev ikke aktiveret: dens huskede enheder kunne ikke glemmes. Prøv igen.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Kontoen blev ikke gemt: dens niveau blev ændret af en anden i mellemtiden. Genindlæs kontoen, og prøv igen.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Kontoen kunne ikke gemmes.');

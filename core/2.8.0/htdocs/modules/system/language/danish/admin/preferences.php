@@ -311,3 +311,33 @@ define('_MD_AM_TWOFACTORMODE', 'Totrinsgodkendelse');
 define('_MD_AM_TWOFACTORMODEDSC', 'Fra sætter alle anden-faktor-udfordringer på pause, mens hvert medlems tilmelding bevares. Valgfri lader medlemmer tilmelde en authenticator-app eller e-mail-koder, og udfordrer medlemmer, der allerede har tilmeldt sig.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'Fra (sat på pause)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Valgfri');
+
+// ---- scaffolded for [danish] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'Editorer');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'Værktøjslinjeknapper i SCEditor');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'Knapper, der vises på SCEditors værktøjslinje. De beholder deres standardrækkefølge og gruppering; fravælg en knap for at skjule den. mp3-knappen vises kun, når mp3-udvidelsen er slået til i textsanitizer-filen config.php (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'SCEditor-plugins');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'Valgfrie SCEditor-plugins, der skal indlæses: autosave (gendanner ikke-sendt tekst), autoyoutube (gør indsatte YouTube-links til videoer), plaintext (indsæt som almindelig tekst), undo (fortryd/gentag-historik).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'Aktivér humørikoner i SCEditor?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'Viser knappen til humørikoner og omdanner smiley-koder til billeder under indtastning. Smileyerne hentes fra System > Smilies.');
+define('_MD_AM_SCEDITOR_RESIZE', 'Tillad ændring af SCEditors størrelse?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'Lader brugerne trække i den nederste kant for at ændre editorens størrelse.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'Lad SCEditor vokse med indholdet?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'Gør editoren automatisk højere, efterhånden som teksten vokser.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'Aktivér stavekontrol i SCEditor?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'Bruger browserens stavekontrol under indtastning.');
+define('_MD_AM_SCEDITOR_WIDTH', 'Bredde på SCEditor');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'Standardbredde, f.eks. 100% eller 600px. Et modul, der angiver sin egen bredde, beholder den.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'Højde på SCEditor');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'Standardhøjde, f.eks. 400px. Et modul, der angiver sin egen højde, beholder den.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'Kategori for billeder slæbt ind i SCEditor');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'ID for den billedkategori, der modtager billeder, som slippes eller indsættes i editoren (se System > Billeder). 0 slår dette fra. Kun indloggede brugere, der må uploade til kategorien, kan slippe billeder.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— Sitets standard —');

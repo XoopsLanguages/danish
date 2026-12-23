@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Deaktivér kommentarer');
 define('_CM_USER', 'Navn');
 define('_CM_EMAIL', 'E-mail');
 define('_CM_URL', 'Hjemmeside');
+
+// ---- scaffolded for [danish] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Kommentaren kunne ikke gemmes.');

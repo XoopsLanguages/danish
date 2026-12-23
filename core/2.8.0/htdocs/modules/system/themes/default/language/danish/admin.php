@@ -57,3 +57,9 @@ define('_OXYGEN_HELP_DESC_3', 'Hvis du har brug for mere hjælp og information t
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Composer-pakker');
 
+
+// ---- scaffolded for [danish] from english/htdocs/modules/system/themes/default/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'Editorer');
+define('_OXYGEN_DARK_MODE', 'Mørk tilstand');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'Ingen offentliggjort sikkerhedsadvarsel gælder for en installeret version (kontrolleret med Packagist).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Kontrol af sikkerhedsadvarsler er ikke tilgængelig.');

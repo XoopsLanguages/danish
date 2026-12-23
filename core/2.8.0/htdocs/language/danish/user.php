@@ -126,3 +126,21 @@ define('_US_AIM', 'AIM');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Er du sikker på, at du vil logge ud?');
+
+// ---- scaffolded for [danish] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'Adgangskoden indeholder et tegn, der ikke kan bruges.');
+define('_US_PWDTOOLONG', 'Adgangskoden overskrider den maksimale længde.');
+define('_US_FORGETDEVICES', 'Glem huskede enheder');
+define('_US_FORGETDEVICES_CONFIRM', 'Skal alle enheder, der husker denne konto, stoppe med at logge ind automatisk? Hver enhed vil bede om din adgangskode næste gang. Sessioner, der allerede er åbne på andre enheder, forbliver åbne, indtil de slutter; skift din adgangskode for også at afslutte dem.');
+define('_US_FORGETDEVICES_DONE', 'Dine huskede enheder er blevet glemt. Hver enhed vil bede om din adgangskode næste gang.');
+define('_US_FORGETDEVICES_FAILED', 'Dine huskede enheder kunne ikke glemmes. Prøv igen senere.');
+define('_US_REMEMBER_NOT_CLEARED', 'Et husket login på denne enhed kunne ikke ryddes på serveren. Ejeren kan stoppe det med „Glem huskede enheder“ i sine kontoindstillinger.');
+define('_US_LOGOUT_UNCONFIRMED', 'Denne enhed er logget ud, men webstedet kunne ikke bekræfte, at det huskede login blev annulleret. Hvis du tror, at cookien er blevet kopieret, så brug „Glem huskede enheder“ eller skift din adgangskode.');
+define('_US_REMEMBER_NOT_SAVED', 'Du er logget ind, men denne enhed kunne ikke huskes. Du vil blive bedt om din adgangskode næste gang.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Webmastere');
+define('_US_GROUP_USERS', 'Registrede brugere');
+define('_US_GROUP_ANONYMOUS', 'Anonyme brugere');
+define('_US_LANGUAGE', 'Sprog');
+define('_US_LANGUAGE_DESC', 'Vælg det sprog, der bruges til din konto.');

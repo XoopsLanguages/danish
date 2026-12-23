@@ -70,3 +70,7 @@ define('_AM_SYSTEM_USAGE', 'Brug');
 define('_AM_SYSTEM_ACTIVE', 'Aktiv');
 define('_AM_SYSTEM_MENUS', 'Menuer');
 define('_AM_SYSTEM_MENUS_DESC', 'Administrer webstedsnavigationsmenuer');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', 'Sprog');
+define('_AM_SYSTEM_LANGUAGES_DESC', 'Administrer installerede grænsefladesprog, status for sprogpakker og tilsidesættelser af sitets oversættelser.');

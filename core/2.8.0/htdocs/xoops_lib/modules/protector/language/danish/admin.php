@@ -11,7 +11,7 @@ define('_AM_TH_agent', 'AGENT');
 define('_AM_TH_TYPE', 'type');
 define('_AM_TH_DESCRIPTION', 'Profilemodulet er til styring af brugerdefinerede brugerprofil felter.');
 define('_AM_TH_BADIPS','Bad IPer<br /><br /><span style="font-weight:normal;">Angiv hver IP per linie<br />Hvis feltet er tomt er alle ip lovlige</span>');
-define('_AM_TH_GROUP1IPS','Tilladte iper for Grouppe=1<br /><br /><span style="font-weight:normal;">Skriv hver IP per linie.<br />192.168. betyder 192.168.*<br />Tom betyder alle iper er tilladte</span>');
+define('_AM_TH_GROUP1IPS','Tilladte IP-adresser for gruppe=1<br><br><span style="font-weight:normal;">Angiv én adresse eller ét præfiks pr. linje. Præfikser slutter med et punktum eller kolon (192.168. eller 2001:db8:).<br>Medtag din nuværende IP, eller lad feltet stå tomt for at tillade alle IP-adresser.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Kompakt log');
 define('_AM_BUTTON_COMPACTLOG', 'Komprimer den!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Gengangere (ip, type) poster vil blive fjernet');
@@ -71,3 +71,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'Sidste time');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [danish] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Ingen af listerne blev gemt. Angiv gyldige adresser eller præfikser for gruppe 1, der omfatter din nuværende IP, eller lad feltet stå tomt for at tillade alle IP-adresser.');

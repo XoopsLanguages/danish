@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Links');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Elementer');
+
+// ---- scaffolded for [danish] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Ingen offentliggjort sikkerhedsadvarsel gælder for en installeret version (kontrolleret med Packagist).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Kontrol af sikkerhedsadvarsler er ikke tilgængelig.');

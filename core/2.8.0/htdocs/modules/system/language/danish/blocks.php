@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "Blok 'Waiting Contents' er for�
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Blokhøjde (linjer)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Sprog');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Sprogvisning');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Flaggitter');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Flag og egne navne');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Kun egne navne');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Rulleliste');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Kolonner (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Flagbredde i pixels (16–48)');

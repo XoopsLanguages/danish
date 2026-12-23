@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Tjek tabel(ler)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Analyser tabel(ler)');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'post(er)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Optimer tabel(ler)');
+
+// ---- scaffolded for [danish] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Dump-mappen kunne ikke oprettes eller beskyttes, så ingen dump blev skrevet.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Dumpet blev skrevet, men dets rettigheder kunne ikke begrænses til ejeren (0600). Kontroller filen, før du lader den ligge på serveren.');

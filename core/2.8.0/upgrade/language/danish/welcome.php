@@ -13,6 +13,7 @@ define(
 <em>Opgrader</em> vil undersøge denne XOOPS installation og anvende eventuelle nødvendige patches for at gøre den kompatibel 
 med den nye XOOPS kode. Patches kan omfatte databaseændringer, tilføjelse af standardindstillinger for nye
 konfigurationselementer, fil- og dataopdateringer og mere.
+Guiden kontrollerer hvert trin mod dit websteds aktuelle tilstand, så en tidligere versions trin kan stadig have arbejde at udføre.
 <p>
 Efter hver patch vil opgraderingsprogrammet rapportere status og vente på, at dit input fortsætter. Hos
 slutningen af opgraderingen, vil kontrollen gå til systemmodulets opdateringsfunktion.
@@ -26,3 +27,7 @@ Når opgraderingen er fuldført, skal du ikke glemme at:
 
 EOT,
 );
+
+// ---- scaffolded for [danish] from english/upgrade/language/english/welcome.php ----
+define('_XOOPS_UPGRADE_BACKUP_CONFIRM', 'Jeg har en aktuel sikkerhedskopi af databasen, mainfile.php og mappen xoops_data, og jeg ved, hvordan jeg gendanner den.');
+define('_XOOPS_UPGRADE_BACKUP_REQUIRED', 'Patchene ændrer databasen og filerne direkte og kan ikke fortrydes herfra. Tag først en sikkerhedskopi, og sæt derefter kryds i feltet nedenfor for at fortsætte.');
